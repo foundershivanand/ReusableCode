@@ -10,48 +10,76 @@ const CORS_HEADERS = {
 export const ECOSYSTEM_LINKS = [
   {
     id: "project-manage",
-    title: "Product Hub",
-    description: "96 Projects & Master Launch OS — Central management and launch control.",
+    title: "Project Manage",
+    description: "96 Projects & Master Launch OS — Central management, Kanban boards, and launch control.",
     url: "https://project-manage-z6u.pages.dev/",
     category: "Management",
     badge: "96 Projects",
     icon: "📊",
   },
   {
+    id: "reusable",
+    title: "Reusable Code Library",
+    description: "Unified Personal Product Factory — 263 modules across Web, Bots, AI Agents, and Mobile.",
+    url: "https://reusable-dpy.pages.dev/",
+    category: "Architecture",
+    badge: "263 Modules",
+    icon: "⚡",
+    isCurrentProject: true,
+  },
+  {
+    id: "launchpilot",
+    title: "LaunchPilot",
+    description: "AI Startup Distribution Engine — Multi-channel marketing, submissions, and growth analytics.",
+    url: "https://launchpilot.foundershivanand.workers.dev/",
+    category: "Marketing",
+    badge: "Launch Engine",
+    icon: "🚀",
+  },
+  {
     id: "finder",
-    title: "Project & Startup Finder",
-    description: "Market discovery directory — Find live SaaS products, apps, and verified deals.",
+    title: "Finder — Startup & App Ideas",
+    description: "Market discovery directory — Find live SaaS products, apps, and validated opportunities.",
     url: "https://finder-d17.pages.dev/",
     category: "Discovery",
     badge: "Live Directory",
     icon: "🔍",
   },
   {
-    id: "bots-reusable",
-    title: "Bots Reusable Factory",
-    description: "Enterprise bot product factory — Production-grade reusable telegram, discord & automation bots.",
-    url: "https://botserusable.pages.dev/",
-    category: "Bots",
-    badge: "Bot Factory",
-    icon: "🤖",
+    id: "skillforge",
+    title: "SkillForge",
+    description: "Deliberate practice skill training, coding drills, and mastery evaluation platform.",
+    url: "https://skillforge-i9b.pages.dev/",
+    category: "Skills",
+    badge: "SkillForge",
+    icon: "🎯",
   },
   {
-    id: "agents-reusable",
-    title: "AI Agents Reusable Factory",
-    description: "Autonomous AI agent product factory — Multi-agent orchestrations and reusable agent harnesses.",
-    url: "https://agentsreusable.pages.dev/",
-    category: "AI",
-    badge: "Agent Factory",
+    id: "content-os",
+    title: "Content OS",
+    description: "Viral content studio, video script ideation, hook optimization, and social publishing.",
+    url: "https://content-os.foundershivanand.workers.dev/",
+    category: "Content",
+    badge: "Content OS",
+    icon: "🎬",
+  },
+  {
+    id: "second-brain",
+    title: "Second Brain",
+    description: "Personal knowledge graph, markdown vault sync, and edge memory retrieval.",
+    url: "https://second-brain-web-d8x.pages.dev/",
+    category: "Knowledge",
+    badge: "Second Brain",
     icon: "🧠",
   },
   {
-    id: "app-reusable",
-    title: "Mobile Product Factory",
-    description: "Mobile & app product factory — 163 production-grade reusable modules for mobile apps.",
-    url: "https://appreusable.pages.dev/",
-    category: "Mobile",
-    badge: "163 Modules",
-    icon: "📱",
+    id: "setup-factory",
+    title: "Setup Factory",
+    description: "Project scaffolding, boilerplate generators, and vibe-coding mission control.",
+    url: "https://setup-factory.pages.dev/",
+    category: "DevTools",
+    badge: "Setup Factory",
+    icon: "🛠️",
   },
   {
     id: "mentor-api",
@@ -63,6 +91,10 @@ export const ECOSYSTEM_LINKS = [
     icon: "⚔️",
   },
 ];
+
+export function getExternalEcosystemLinks() {
+  return ECOSYSTEM_LINKS.filter((item) => !item.isCurrentProject);
+}
 
 function jsonResponse(data: unknown, status = 200, extraHeaders: Record<string, string> = {}): Response {
   return new Response(JSON.stringify(data, null, 2), {
@@ -634,7 +666,7 @@ function renderHtml(): string {
         <button class="modal-close" onclick="closeLinksModal()" aria-label="Close modal">&times;</button>
       </div>
       <div class="modal-body">
-        ${ECOSYSTEM_LINKS.map(item => `
+        ${getExternalEcosystemLinks().map(item => `
           <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="link-card">
             <div class="link-icon">${item.icon}</div>
             <div class="link-content">

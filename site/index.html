@@ -86,7 +86,7 @@
       <div class="flex items-center gap-2.5">
         <button onclick="openEcosystemModal()" class="flex items-center gap-2 text-xs font-semibold px-3 py-1.5 rounded-lg bg-dark-card border border-dark-border text-slate-300 hover:text-white hover:border-indigo-500/50 hover:bg-dark-hover transition">
           <i data-lucide="grid" class="w-4 h-4 text-indigo-400"></i>
-          <span>All Portals</span>
+          <span>All Links</span>
         </button>
 
         <a href="#pdfs" class="hidden md:flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-dark-card border border-dark-border text-slate-300 hover:text-white hover:border-slate-600 transition">
@@ -437,60 +437,138 @@
 
   <!-- Ecosystem Portals Modal -->
   <div id="ecosystemModal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-black/80 backdrop-blur-sm p-4 flex items-center justify-center">
-    <div class="relative w-full max-w-2xl bg-dark-card border border-dark-border rounded-2xl p-6 shadow-2xl">
-      <div class="flex items-center justify-between pb-4 border-b border-dark-border">
+    <div class="relative w-full max-w-2xl max-h-[85vh] flex flex-col bg-dark-card border border-dark-border rounded-2xl p-6 shadow-2xl">
+      <div class="flex items-center justify-between pb-4 border-b border-dark-border shrink-0">
         <div>
           <h3 class="text-lg font-bold text-white flex items-center gap-2">
-            Connected Ecosystem Portals
-            <span class="text-[10px] uppercase font-semibold px-2 py-0.5 rounded-full bg-indigo-950 text-indigo-400 border border-indigo-800/60">6 Live Hubs</span>
+            All Ecosystem Links
+            <span class="text-[10px] uppercase font-semibold px-2 py-0.5 rounded-full bg-indigo-950 text-indigo-400 border border-indigo-800/60">8 Live Hubs</span>
           </h3>
-          <p class="text-xs text-slate-400 mt-0.5">Central management, discovery, and live Cloudflare edge runtimes.</p>
+          <p class="text-xs text-slate-400 mt-0.5">Central management, discovery, marketing, learning, and live Cloudflare edge runtimes.</p>
         </div>
         <button onclick="closeEcosystemModal()" class="text-slate-400 hover:text-white p-1.5 rounded-lg bg-dark-surface border border-dark-border">
           <i data-lucide="x" class="w-5 h-5"></i>
         </button>
       </div>
 
-      <div class="mt-4 space-y-3">
-        <!-- Portal 1 -->
-        <a href="https://project-manage-z6u.pages.dev/" target="_blank" class="block p-3.5 rounded-xl bg-dark-surface border border-dark-border hover:border-indigo-500/50 hover:bg-dark-hover transition">
-          <div class="flex items-center justify-between">
-            <div class="flex items-center gap-3">
-              <div class="text-xl">📊</div>
-              <div>
-                <h4 class="font-bold text-white text-sm">Product Hub — Master Launch OS</h4>
-                <p class="text-xs text-slate-400">96 projects lifecycle tracking, metrics, and launch control.</p>
+      <div class="mt-4 space-y-2.5 overflow-y-auto pr-1">
+        <!-- Portal 1: Project Manage -->
+        <a href="https://project-manage-z6u.pages.dev/" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-xl bg-dark-surface border border-dark-border hover:border-indigo-500/50 hover:bg-dark-hover transition">
+          <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="text-xl shrink-0">📊</div>
+              <div class="min-w-0">
+                <h4 class="font-bold text-white text-sm">Project Manage — Master Launch OS</h4>
+                <p class="text-xs text-slate-400">Kanban boards, 817-task launch checklists, and 96-project lifecycle tracking.</p>
+                <p class="text-[11px] font-mono text-indigo-400/90 mt-0.5 truncate">https://project-manage-z6u.pages.dev/</p>
               </div>
             </div>
-            <i data-lucide="external-link" class="w-4 h-4 text-slate-400"></i>
+            <i data-lucide="external-link" class="w-4 h-4 text-slate-400 shrink-0"></i>
           </div>
         </a>
 
-        <!-- Portal 2 -->
-        <a href="https://finder-d17.pages.dev/" target="_blank" class="block p-3.5 rounded-xl bg-dark-surface border border-dark-border hover:border-sky-500/50 hover:bg-dark-hover transition">
-          <div class="flex items-center justify-between">
-            <div class="flex items-center gap-3">
-              <div class="text-xl">🔍</div>
-              <div>
-                <h4 class="font-bold text-white text-sm">Project & Startup Finder</h4>
-                <p class="text-xs text-slate-400">Market discovery directory and verified software deals.</p>
+        <!-- Portal 2: LaunchPilot -->
+        <a href="https://launchpilot.foundershivanand.workers.dev/" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-xl bg-dark-surface border border-dark-border hover:border-orange-500/50 hover:bg-dark-hover transition">
+          <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="text-xl shrink-0">🚀</div>
+              <div class="min-w-0">
+                <h4 class="font-bold text-white text-sm">LaunchPilot — Marketing Automation</h4>
+                <p class="text-xs text-slate-400">AI startup distribution engine for multi-channel submissions and growth analytics.</p>
+                <p class="text-[11px] font-mono text-orange-400/90 mt-0.5 truncate">https://launchpilot.foundershivanand.workers.dev/</p>
               </div>
             </div>
-            <i data-lucide="external-link" class="w-4 h-4 text-slate-400"></i>
+            <i data-lucide="external-link" class="w-4 h-4 text-slate-400 shrink-0"></i>
           </div>
         </a>
 
-        <!-- Portal 3 -->
-        <a href="https://mentor-api.foundershivanand.workers.dev/" target="_blank" class="block p-3.5 rounded-xl bg-dark-surface border border-dark-border hover:border-orange-500/50 hover:bg-dark-hover transition">
-          <div class="flex items-center justify-between">
-            <div class="flex items-center gap-3">
-              <div class="text-xl">⚔️</div>
-              <div>
+        <!-- Portal 3: Finder -->
+        <a href="https://finder-d17.pages.dev/" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-xl bg-dark-surface border border-dark-border hover:border-sky-500/50 hover:bg-dark-hover transition">
+          <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="text-xl shrink-0">🔍</div>
+              <div class="min-w-0">
+                <h4 class="font-bold text-white text-sm">Finder — Startup & App Ideas</h4>
+                <p class="text-xs text-slate-400">Market discovery directory and validated startup opportunity blueprints.</p>
+                <p class="text-[11px] font-mono text-sky-400/90 mt-0.5 truncate">https://finder-d17.pages.dev/</p>
+              </div>
+            </div>
+            <i data-lucide="external-link" class="w-4 h-4 text-slate-400 shrink-0"></i>
+          </div>
+        </a>
+
+        <!-- Portal 4: SkillForge -->
+        <a href="https://skillforge-i9b.pages.dev/" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-xl bg-dark-surface border border-dark-border hover:border-purple-500/50 hover:bg-dark-hover transition">
+          <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="text-xl shrink-0">🎯</div>
+              <div class="min-w-0">
+                <h4 class="font-bold text-white text-sm">SkillForge — Training & Drills</h4>
+                <p class="text-xs text-slate-400">Deliberate practice skill trees, coding drills, and mastery evaluations.</p>
+                <p class="text-[11px] font-mono text-purple-400/90 mt-0.5 truncate">https://skillforge-i9b.pages.dev/</p>
+              </div>
+            </div>
+            <i data-lucide="external-link" class="w-4 h-4 text-slate-400 shrink-0"></i>
+          </div>
+        </a>
+
+        <!-- Portal 5: Content OS -->
+        <a href="https://content-os.foundershivanand.workers.dev/" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-xl bg-dark-surface border border-dark-border hover:border-pink-500/50 hover:bg-dark-hover transition">
+          <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="text-xl shrink-0">🎬</div>
+              <div class="min-w-0">
+                <h4 class="font-bold text-white text-sm">Content OS — Content Studio</h4>
+                <p class="text-xs text-slate-400">Viral script ideation, hook optimization, and multi-channel content publishing.</p>
+                <p class="text-[11px] font-mono text-pink-400/90 mt-0.5 truncate">https://content-os.foundershivanand.workers.dev/</p>
+              </div>
+            </div>
+            <i data-lucide="external-link" class="w-4 h-4 text-slate-400 shrink-0"></i>
+          </div>
+        </a>
+
+        <!-- Portal 6: Second Brain -->
+        <a href="https://second-brain-web-d8x.pages.dev/" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-xl bg-dark-surface border border-dark-border hover:border-teal-500/50 hover:bg-dark-hover transition">
+          <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="text-xl shrink-0">🧠</div>
+              <div class="min-w-0">
+                <h4 class="font-bold text-white text-sm">Second Brain — Knowledge Graph</h4>
+                <p class="text-xs text-slate-400">Personal knowledge capture, markdown vault sync, and edge memory retrieval.</p>
+                <p class="text-[11px] font-mono text-teal-400/90 mt-0.5 truncate">https://second-brain-web-d8x.pages.dev/</p>
+              </div>
+            </div>
+            <i data-lucide="external-link" class="w-4 h-4 text-slate-400 shrink-0"></i>
+          </div>
+        </a>
+
+        <!-- Portal 7: Setup Factory -->
+        <a href="https://setup-factory.pages.dev/" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-xl bg-dark-surface border border-dark-border hover:border-amber-500/50 hover:bg-dark-hover transition">
+          <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="text-xl shrink-0">🛠️</div>
+              <div class="min-w-0">
+                <h4 class="font-bold text-white text-sm">Setup Factory — Dev Bootstrapping</h4>
+                <p class="text-xs text-slate-400">Project scaffolding, boilerplate generators, and vibe-coding mission control.</p>
+                <p class="text-[11px] font-mono text-amber-400/90 mt-0.5 truncate">https://setup-factory.pages.dev/</p>
+              </div>
+            </div>
+            <i data-lucide="external-link" class="w-4 h-4 text-slate-400 shrink-0"></i>
+          </div>
+        </a>
+
+        <!-- Portal 8: AI Mentor OS -->
+        <a href="https://mentor-api.foundershivanand.workers.dev/" target="_blank" rel="noopener noreferrer" class="block p-3.5 rounded-xl bg-dark-surface border border-dark-border hover:border-rose-500/50 hover:bg-dark-hover transition">
+          <div class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="text-xl shrink-0">⚔️</div>
+              <div class="min-w-0">
                 <h4 class="font-bold text-white text-sm">AI Mentor Operating System</h4>
                 <p class="text-xs text-slate-400">Adversarial practice arena, 15 skills taxonomy, Turso edge intelligence.</p>
+                <p class="text-[11px] font-mono text-rose-400/90 mt-0.5 truncate">https://mentor-api.foundershivanand.workers.dev/</p>
               </div>
             </div>
-            <i data-lucide="external-link" class="w-4 h-4 text-slate-400"></i>
+            <i data-lucide="external-link" class="w-4 h-4 text-slate-400 shrink-0"></i>
           </div>
         </a>
       </div>
@@ -702,6 +780,18 @@
         copyText(pullCmd);
       }
     }
+
+    window.ALL_ECOSYSTEM_LINKS = [
+      { id: 'project-manage', name: 'Project Manage', url: 'https://project-manage-z6u.pages.dev/' },
+      { id: 'reusable', name: 'Reusable Components', url: 'https://reusable-dpy.pages.dev/', isCurrentProject: true },
+      { id: 'launchpilot', name: 'LaunchPilot', url: 'https://launchpilot.foundershivanand.workers.dev/' },
+      { id: 'finder', name: 'Finder', url: 'https://finder-d17.pages.dev/' },
+      { id: 'skillforge', name: 'SkillForge', url: 'https://skillforge-i9b.pages.dev/' },
+      { id: 'content-os', name: 'Content OS', url: 'https://content-os.foundershivanand.workers.dev/' },
+      { id: 'second-brain', name: 'Second Brain', url: 'https://second-brain-web-d8x.pages.dev/' },
+      { id: 'setup-factory', name: 'Setup Factory', url: 'https://setup-factory.pages.dev/' },
+      { id: 'mentor-api', name: 'AI Mentor OS', url: 'https://mentor-api.foundershivanand.workers.dev/' },
+    ];
 
     function openEcosystemModal() {
       document.getElementById('ecosystemModal').classList.remove('hidden');
